@@ -10,7 +10,7 @@ kubectl create secret docker-registry demo \
   --docker-email=mothemanoj02@gmail.com
 ```
 
-## resatrt the deployment
+## restart the deployment
 
 ```
 kubectl rollout restart deployment nginx-deployment
