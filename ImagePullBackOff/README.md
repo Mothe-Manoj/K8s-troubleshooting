@@ -20,3 +20,4 @@ Kubernetes raises the delay between each attempt until it reaches a compiled-in 
 kubectl describe pod <pod-name>
 
 
+<img width="656" height="144" alt="Screenshot 2026-02-19 at 3 47 19 PM" src="https://github.com/user-attachments/assets/e7e70b84-8e83-4e65-bf30-214f478cc5ae" />
